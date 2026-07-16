@@ -1,0 +1,23 @@
+{
+  "regression": {
+    "model": "Random Forest",
+    "rmse": 10.76,
+    "mae": 7.375,
+    "r2": 0.582
+  },
+  "classification": {
+    "model": "Random Forest",
+    "bal_acc": 0.653,
+    "f1_macro": 0.65,
+    "auc_ovr": 0.856
+  },
+  "binary_degraded": {
+    "model": "XGBoost",
+    "bal_acc": 0.563,
+    "f1_pos": 0.246,
+    "auc": 0.785
+  },
+  "n_data_total": 8584,
+  "n_test": 2585,
+  "high_risk": 405
+}
